@@ -1,0 +1,10 @@
+{
+	"required": true,
+	"package": "net.kinggregv.difficultyoverwrite.mixin",
+	"compatibilityLevel": "${java_level}",
+	"mixins": ["MinecraftServerMixin"],
+	"client": ["CreateWorldScreenMixin", "DifficultyButtonsMixin", "GameTabMixin", "WorldCreationUiStateMixin"],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

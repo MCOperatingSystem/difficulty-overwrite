@@ -1,0 +1,19 @@
+{
+	"schemaVersion": 1,
+	"id": "difficultyoverwrite",
+	"version": "${version}",
+	"name": "Difficulty Overwrite",
+	"description": "Lets hardcore worlds use any difficulty: Peaceful, Easy, Normal or Hard.",
+	"authors": ["Kinggregv2"],
+	"contact": {
+		"sources": "https://github.com/MCOperatingSystem/difficulty-overwrite"
+	},
+	"license": "GPL-3.0-or-later",
+	"environment": "*",
+	"mixins": ["difficultyoverwrite.mixins.json"],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "${minecraft}",
+		"java": ">=${java}"
+	}
+}
